@@ -1,0 +1,4 @@
+cualquier usuario de la organización -> Ptree
+
+Drive -> Configurado cualquiera con el enlace, que pertenezca a Ptree y como Lector -> Lectura de archivos
+Drive -> cuenta por cuenta la configuro como Editor -> Leer y editar los archivos
