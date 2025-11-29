@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login -
+        <?= config.APP_NAME ?>
+    </title>
+    <?!= include('css/styles') ?>
+</head>
+
+<body>
+
+    <?!= include('partials/header') ?>
+
+    <main class="container mx-auto px-4 py-8">
+        <h1>Iniciar sesión</h1>
+
+        <form method="post" action="?page=login">
+            <label>Email</label><br>
+            <input type="email" name="email" required><br><br>
+
+            <label>Contraseña</label><br>
+            <input type="password" name="password" required><br><br>
+
+            <button type="submit">Entrar</button>
+        </form>
+
+        <p><a href="?page=index">Volver al inicio</a></p>
+    </main>
+
+    <?!= include('js/app') ?>
+
+</body>
+
+</html>

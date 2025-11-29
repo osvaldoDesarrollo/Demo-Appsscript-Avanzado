@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil -
+        <?= config.APP_NAME ?>
+    </title>
+    <?!= include('css/styles') ?>
+</head>
+
+<body>
+
+    <?!= include('partials/header') ?>
+
+    <main class="container mx-auto px-4 py-8">
+        <h1>Perfil de usuario</h1>
+
+        <p><strong>Nombre:</strong>
+            <?= user.name ?>
+        </p>
+        <p><strong>Email:</strong>
+            <?= user.email ?>
+        </p>
+        <p><strong>Rol:</strong>
+            <?= user.role ?>
+        </p>
+
+        <a href="?page=dashboard">Volver al Dashboard</a>
+    </main>
+
+    <?!= include('js/app') ?>
+
+</body>
+
+</html>

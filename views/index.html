@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>
+        <?= config.APP_NAME ?> - Inicio
+    </title>
+    <?!= include('css/styles') ?>
+</head>
+
+<body>
+
+    <?!= include('partials/header') ?>
+
+    <main class="container mx-auto px-4 py-8">
+        <p class="h1">Bienvenido a
+            <?= config.APP_NAME ?>
+        </p>
+        <p>Este es un ejemplo de página pública.</p>
+
+        <a href="?page=login">Iniciar sesión</a>
+    </main>
+
+    <?!= include('js/app') ?>
+
+</body>
+
+</html>
